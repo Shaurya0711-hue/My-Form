@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Form 1</title>
+</head>
+<body bgcolor=pink>
+<form name="AppData" action="C:\Users\user\Desktop\Form" method="post"><center><h1>Library Membership Application</h1></center>
+	Applicant's Name:<input type="text" name="Name" size="30" placeholder="Enter your name" required><br><br>
+	Permanent Address:<input type="text" name="Address" size="60" placeholder="Enter your Address" required><br><br>
+	City:<input type="text" name="City" size="25" placeholder="Enter your City" required><br><br>
+	Date of Birth:<input type="date" name="DOB" placeholder="Enter your DOB" required><br><br>
+	Gender:
+	<input type="radio" name="Gender" value="M">Male
+	<input type="radio" name="Gender" value="F">Female
+	<input type="radio" name="Gender" value="Other">Other<br><br>
+	Subject of Interest:
+	<pre><input type="checkbox" name="cb1" value="">Maths<input type="checkbox" name="cb2" value="">Physics<input type="checkbox" name="cb3" value="">Chemistry<input type="checkbox" name="cb4" value="">Biology<input type="checkbox" name="cb5" value="">Economics<input type="checkbox" name="cb6" value="">Accountancy<input type="checkbox" name="cb7" value="">History<input type="checkbox" name="cb8" value="">Geography<input type="checkbox" name="cb9" value="">Political Science<input type="checkbox" name="cb10" value="">Hindi<input type="checkbox" name="cb11" value="">English<input type="checkbox" name="cb12" value="">Computers</pre>
+	Time Slot Required:<select>
+		<option>8:00-10:00 AM</option>
+		<option>10:00-12:00 NOON</option>
+		<option>12:00-2:00 PM</option>
+		<option>2:00-4:00 PM</option>
+		<option>4:00-6:00 PM</option>
+		<option>6:00-8:00 PM</option>
+		</select><br><br>
+	Membership:<select name="Membership">
+		<option onselect="myfunction()">Monthly</option>
+		<option>Quaterly</option>
+		<option>Half Yearly</option>
+		<option>Yearly</option>
+		<option>Life Membership</option>
+	</select><br><br>
+	<input type="checkbox" name="cb13">I/We have read the terms and condition(s) of joining the library and agree to abide by the rules.
+	<br>
+	<pre>
+		<input type="submit" name="submit" value="Confirm">  <input type="reset" name="reset" value="Clear">
+	</pre>
+</form>
+</body>
+</html>
